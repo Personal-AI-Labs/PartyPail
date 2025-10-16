@@ -1,0 +1,32 @@
+/* Style the "Add to Cart" button */
+.woocommerce a.button.add_to_cart_button {
+    background-color: #0073aa;
+    color: #ffffff;
+    border-radius: 5px;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+.woocommerce a.button.add_to_cart_button:hover {
+    background-color: #005a87;
+    color: #ffffff;
+}
+
+/* Style the product grid */
+.woocommerce ul.products li.product {
+    text-align: center;
+}
+
+.woocommerce ul.products li.product .price {
+    color: #0073aa;
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+
+.woocommerce .col2-set .col-1,
+.woocommerce-page .col2-set .col-1,
+.woocommerce .col2-set .col-2,
+.woocommerce-page .col2-set .col-2 {
+    float: none;
+    width: 100%;
+}
